@@ -1,6 +1,6 @@
 {
   "name": "express-bookshelf-jsonapi",
-  "version": "0.2.9",
+  "version": "0.3.3",
   "description": "Create JSON API endpoints from bookshelf",
   "main": "index.js",
   "scripts": {
@@ -12,20 +12,20 @@
   "alias": "ebja",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/ErisDS/express-bookshelf-jsonapi.git"
+    "url": "git+https://github.com/sam-lord/express-bookshelf-jsonapi.git"
   },
   "author": "Hannah Wolfe",
   "license": "MIT",
   "bugs": {
-    "url": "https://github.com/ErisDS/express-bookshelf-jsonapi/issues"
+    "url": "https://github.com/sam-lord/express-bookshelf-jsonapi/issues"
   },
-  "homepage": "https://github.com/ErisDS/express-bookshelf-jsonapi#readme",
+  "homepage": "https://github.com/sam-lord/express-bookshelf-jsonapi#readme",
   "dependencies": {
-    "bookshelf-jsonapi-params": "1.0.0-beta.1",
+    "bookshelf-jsonapi-params": "1.5.3",
     "debug": "2.2.0",
     "express": "4.14.0",
     "ghost-ignition": "2.3.0",
-    "jsonapi-mapper": "1.0.0-beta.9",
+    "jsonapi-mapper": "https://github.com/sam-lord/jsonapi-mapper/tarball/723e975e04c51b42620280ab3d2af40f70133f3b",
     "jsonapi-query-parser": "1.3.1",
     "lodash": "4.16.4",
     "merge-descriptors": "1.0.1"
